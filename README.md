@@ -8,5 +8,3 @@
 Appleメニューの「このMacについて」で種類を確認してください。ZIPを展開し、`StatusHUD.app` を開きます。Pythonのインストールは不要です。
 
 HUDの表示・非表示は `Command + Control + H` です。このバージョンはAppleの公証を受けていません。
-
-**Code → Download ZIP** はこのブランチをまとめてダウンロードします。展開した中から、お使いのMacに対応する配布用ZIPをさらに展開してください。
