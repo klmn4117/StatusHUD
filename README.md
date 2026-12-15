@@ -12,8 +12,6 @@
 
 対応するZIPを展開し、Windowsでは `StatusHUD.exe`、Macでは `StatusHUD.app` を開いてください。Pythonのインストールは不要です。Macの種類はAppleメニューの「このMacについて」で確認できます。
 
-配布ブランチの **Code → Download ZIP** でも、そのブランチのファイルだけをまとめて取得できます。展開した中に配布用ZIPが入っています。
-
 ## 起動とショートカット
 
 - Windowsでは、展開したフォルダから実行してください。既定の表示切り替えは `Ctrl + Alt + H` です。
