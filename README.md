@@ -5,5 +5,3 @@
 ZIP全体を展開し、展開先の `StatusHUD.exe` を開きます。Pythonのインストールは不要です。このバージョンはx64向けで、Authenticode署名なしで配布しています。
 
 HUDの表示・非表示は `Ctrl + Alt + H` です。
-
-**Code → Download ZIP** はこのブランチをまとめてダウンロードします。展開した中に配布用ZIPが入っています。
