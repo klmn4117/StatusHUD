@@ -6,9 +6,9 @@
 
 | 環境 | v1.0.0の直接ダウンロード | 配布ブランチ |
 | --- | --- | --- |
-| Windows（x64） | [Windows版 ZIP](https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-windows/StatusHUD-v1.0.0-windows-x64.zip) | [windows](https://github.com/klmn4117/status-hud-releases/tree/windows) |
-| Mac（Appleシリコン） | [Appleシリコン版 ZIP](https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip) | [macos](https://github.com/klmn4117/status-hud-releases/tree/macos) |
-| Mac（Intel） | [Intel版 ZIP](https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip) | [macos](https://github.com/klmn4117/status-hud-releases/tree/macos) |
+| Windows（x64） | [Windows版 ZIP](https://raw.githubusercontent.com/klmn4117/StatusHUD/refs/tags/v1.0.0-windows/StatusHUD-v1.0.0-windows-x64.zip) | [windows](https://github.com/klmn4117/StatusHUD/tree/windows) |
+| Mac（Appleシリコン） | [Appleシリコン版 ZIP](https://raw.githubusercontent.com/klmn4117/StatusHUD/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip) | [macos](https://github.com/klmn4117/StatusHUD/tree/macos) |
+| Mac（Intel） | [Intel版 ZIP](https://raw.githubusercontent.com/klmn4117/StatusHUD/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip) | [macos](https://github.com/klmn4117/StatusHUD/tree/macos) |
 
 対応するZIPを展開し、Windowsでは `StatusHUD.exe`、Macでは `StatusHUD.app` を開いてください。Pythonのインストールは不要です。Macの種類はAppleメニューの「このMacについて」で確認できます。
 
