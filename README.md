@@ -2,8 +2,8 @@
 
 | Macの種類 | ダウンロード |
 | --- | --- |
-| Appleシリコン | [StatusHUD-v1.0.0-macos-arm64.zip](https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip) |
-| Intel | [StatusHUD-v1.0.0-macos-x64.zip](https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip) |
+| Appleシリコン | [StatusHUD-v1.0.0-macos-arm64.zip](https://raw.githubusercontent.com/klmn4117/StatusHUD/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip) |
+| Intel | [StatusHUD-v1.0.0-macos-x64.zip](https://raw.githubusercontent.com/klmn4117/StatusHUD/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip) |
 
 Appleメニューの「このMacについて」で種類を確認してください。ZIPを展開し、`StatusHUD.app` を開きます。Pythonのインストールは不要です。
 
